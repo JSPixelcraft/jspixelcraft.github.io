@@ -1,0 +1,3 @@
+# Keep paused products in the repository, outside the published GitHub Pages site.
+exclude:
+  - _disabled
