@@ -241,5 +241,26 @@
     });
   });
 
+  const backToTop = document.createElement("button");
+  backToTop.type = "button";
+  backToTop.className = "back-to-top";
+  backToTop.hidden = true;
+  backToTop.dataset.deLabel = "Nach oben";
+  backToTop.dataset.enLabel = "Back to top";
+  backToTop.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>';
+  body.append(backToTop);
+
+  const updateBackToTop = () => {
+    backToTop.hidden = window.scrollY < 320;
+  };
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  window.addEventListener("pageshow", updateBackToTop);
+  updateBackToTop();
+  backToTop.addEventListener("click", () => {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document.querySelector(".site-header a")?.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: reducedMotion ? "instant" : "smooth" });
+  });
+
   setLanguage(initial);
 })();

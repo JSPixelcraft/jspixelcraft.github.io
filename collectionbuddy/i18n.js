@@ -195,7 +195,7 @@
     ["Kontakt", "Contact"],
     ["Hilfethemen durchsuchen", "Search help topics"],
     ["Collection Buddy einrichten", "Set up Collection Buddy"],
-    ["Öffne Collection Buddy auf einem Mac mit macOS 15 oder neuer.", "Open Collection Buddy on a Mac running macOS 15 or later."],
+    ["Öffne Collection Buddy auf einem Mac mit macOS 15.4 oder neuer.", "Open Collection Buddy on a Mac running macOS 15.4 or later."],
     ["Lege dein erstes lokales Profil an.", "Create your first local profile."],
     ["Füge unter „Quellen“ einen Ordner, ein Laufwerk, eine Freigabe oder deinen Medienserver hinzu.", "Under “Sources,” add a folder, drive, network share or your media server."],
     ["Prüfe anschließend unklare Treffer unter „Metadaten prüfen“.", "Then review ambiguous matches under “Review Metadata.”"],
@@ -377,8 +377,8 @@
 
     const metadata = {
       product: {
-        de: ["Collection Buddy vereint Filme, Serien, Hörbücher, Musik, Karaoke, Spiele, E-Books und Comics in einer übersichtlichen macOS-App.", "Collection Buddy – deine gesamte Mediathek auf dem Mac", "Filme, Serien, Hörbücher, Musik, Karaoke, Spiele, E-Books und Comics in einer App verwalten, wiedergeben und lesen."],
-        en: ["Collection Buddy brings movies, shows, audiobooks, music, karaoke, games, e-books and comics together in one clear macOS app.", "Collection Buddy – your complete media library on Mac", "Manage, play and read movies, shows, audiobooks, music, karaoke, games, e-books and comics in one app."]
+        de: ["Collection Buddy vereint Filme, Serien, Hörbücher, Musik, Karaoke, Retro-Spiele, E-Books und Comics auf deinem Mac.", "Collection Buddy – deine ganze Mediathek auf dem Mac", "Filme, Serien, Hörbücher, Musik, Karaoke, Spiele, E-Books und Comics in einer App verwalten, wiedergeben und lesen."],
+        en: ["Collection Buddy brings movies, shows, audiobooks, music, karaoke, retro games, e-books and comics together on your Mac.", "Collection Buddy – your entire media library on Mac", "Manage, play and read movies, shows, audiobooks, music, karaoke, games, e-books and comics in one app."]
       },
       support: {
         de: ["Hilfe, Anleitungen und häufige Fragen zu Collection Buddy für macOS."],

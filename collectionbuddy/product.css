@@ -1,0 +1,26 @@
+/* Collection Buddy content additions; shared site design remains unchanged. */
+body[data-app="Collection Buddy"][data-page="product"] .collectionbuddy-hero { grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); gap:clamp(28px,4vw,60px); }
+body[data-app="Collection Buddy"] .collectionbuddy-hero-screen { width:100%;margin-right:0;min-width:0; }
+body[data-app="Collection Buddy"] .collectionbuddy-screen figcaption { padding:12px 10px 8px;color:var(--muted);font-size:.76rem;line-height:1.55; }
+body[data-app="Collection Buddy"] .collectionbuddy-purchase-note { margin:12px 0 0;color:var(--muted);font-size:.88rem; }
+body[data-app="Collection Buddy"] .collectionbuddy-highlights { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:8px;margin-bottom:50px; }
+body[data-app="Collection Buddy"] .collectionbuddy-highlights article { display:flex;flex-direction:column;gap:16px; }
+body[data-app="Collection Buddy"] .collectionbuddy-highlights h2 { font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1.2;letter-spacing:-.03em;margin:4px 0 0; }
+body[data-app="Collection Buddy"] .collectionbuddy-highlights p { margin:0; }
+body[data-app="Collection Buddy"] .collectionbuddy-highlights article>a { margin-top:auto;color:var(--accent);font-size:.9rem; }
+body[data-app="Collection Buddy"] .collectionbuddy-highlights figure img { width:100%;height:auto;max-height:430px;object-fit:contain; }
+body[data-app="Collection Buddy"] .collectionbuddy-jump { grid-template-columns:repeat(4,minmax(0,1fr)); }
+body[data-app="Collection Buddy"] .collectionbuddy-jump a { overflow-wrap:anywhere; }
+body[data-app="Collection Buddy"] main section[id] { scroll-margin-top:110px; }
+body[data-app="Collection Buddy"] .collectionbuddy-workflow h2 { font-size:clamp(1.4rem,3vw,2.4rem);line-height:1.25;letter-spacing:-.04em; }
+body[data-app="Collection Buddy"] .collectionbuddy-workflow-steps { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;list-style:decimal-leading-zero;padding:26px 0 0 30px;margin:0; }
+body[data-app="Collection Buddy"] .collectionbuddy-workflow-steps li { min-width:0;padding:0 12px 0 5px;color:var(--accent); }
+body[data-app="Collection Buddy"] .collectionbuddy-workflow-steps h3 { color:var(--text);font-size:1.05rem;margin-bottom:10px; }
+body[data-app="Collection Buddy"] .collectionbuddy-workflow-steps p { color:var(--muted);font-size:.92rem;margin:0; }
+body[data-app="Collection Buddy"] .collectionbuddy-emulator-steps { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin:26px 0;padding-left:28px;color:var(--accent); }
+body[data-app="Collection Buddy"] .collectionbuddy-emulator-steps span { color:var(--text); }
+body[data-app="Collection Buddy"] #emulator .collectionbuddy-screen+.collectionbuddy-screen { margin-top:26px; }
+body[data-app="Collection Buddy"] #filme .collectionbuddy-screen { margin-bottom:26px; }
+body[data-app="Collection Buddy"] .collectionbuddy-module .product-story-content { min-width:0; }
+@media(max-width:1100px){body[data-app="Collection Buddy"][data-page="product"] .collectionbuddy-hero { grid-template-columns:1fr; }body[data-app="Collection Buddy"] .collectionbuddy-hero .hero-copy { max-width:860px; }}
+@media(max-width:680px){body[data-app="Collection Buddy"] .collectionbuddy-highlights,body[data-app="Collection Buddy"] .collectionbuddy-workflow-steps,body[data-app="Collection Buddy"] .collectionbuddy-emulator-steps { grid-template-columns:1fr; }body[data-app="Collection Buddy"] .collectionbuddy-jump { grid-template-columns:repeat(2,minmax(0,1fr)); }body[data-app="Collection Buddy"] .collectionbuddy-highlights article { padding:20px; }body[data-app="Collection Buddy"] .nav { gap:12px;flex-wrap:wrap;padding:12px 0; }body[data-app="Collection Buddy"] .brand { min-width:0; }body[data-app="Collection Buddy"] .brand span { font-size:14px; }body[data-app="Collection Buddy"] .nav-links { order:3;width:100%;justify-content:center;flex-wrap:wrap; }body[data-app="Collection Buddy"] .language-switch { margin-left:auto; }body[data-app="Collection Buddy"] main section[id] { scroll-margin-top:155px; }}
