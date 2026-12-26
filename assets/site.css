@@ -1334,3 +1334,45 @@ body[data-theme="zeitpilot"] .product-overview-copy h2 { font-size: clamp(2.15re
   .back-to-top { transition: none; }
   .back-to-top:hover { transform: none; }
 }
+
+/* Keep the mobile header and long localized headings inside the viewport. */
+@media (max-width: 680px) {
+  .site-header .nav:not(.home-nav) {
+    flex-wrap: wrap;
+    gap: 7px 10px;
+    padding: 9px 0;
+  }
+  .site-header .nav:not(.home-nav) .brand {
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 8px;
+    margin-right: auto;
+  }
+  .site-header .nav:not(.home-nav) .brand img { flex: 0 0 36px; }
+  .site-header .nav:not(.home-nav) .brand span {
+    display: inline;
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .site-header .nav:not(.home-nav) .language-switch { flex: 0 0 auto; margin-left: auto; }
+  .site-header .nav:not(.home-nav) .nav-links {
+    order: 3;
+    flex: 0 0 100%;
+    min-width: 0;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .site-header .nav:not(.home-nav) .nav-links a { white-space: nowrap; }
+}
+@media (max-width: 720px) {
+  .page-intro h1, .hero h1, .home-hero-copy h1 {
+    overflow-wrap: anywhere;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+  .page-intro h1 { font-size: clamp(2.15rem, 9.5vw, 3rem); }
+  body[data-app="ZeitPilot"] .hero h1 { font-size: clamp(2.3rem, 11vw, 3.8rem); }
+}
