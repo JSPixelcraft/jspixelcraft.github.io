@@ -375,8 +375,8 @@
 
     const metadata = {
       product: {
-        de: ["Collection Buddy vereint Filme, Serien, Hörbücher, Musik, Karaoke, Retro-Spiele, E-Books und Comics auf deinem Mac.", "Collection Buddy – deine ganze Mediathek auf dem Mac", "Filme, Serien, Hörbücher, Musik, Karaoke, Spiele, E-Books und Comics in einer App verwalten, wiedergeben und lesen."],
-        en: ["Collection Buddy brings movies, shows, audiobooks, music, karaoke, retro games, e-books and comics together on your Mac.", "Collection Buddy – your entire media library on Mac", "Manage, play and read movies, shows, audiobooks, music, karaoke, games, e-books and comics in one app."]
+        de: ["Collection Buddy vereint Filme, Serien, Hörbücher, Musik, Karaoke, Retro-Spiele, E-Books und Comics auf deinem Mac.", "Collection Buddy – All-in-One Mediathek für macOS", "Filme, Serien, Hörbücher, Musik, Karaoke, Spiele, E-Books und Comics in einer App verwalten, wiedergeben und lesen."],
+        en: ["Collection Buddy brings movies, shows, audiobooks, music, karaoke, retro games, e-books and comics together on your Mac.", "Collection Buddy – Your all-in-one media library for Mac", "Manage, play and read movies, shows, audiobooks, music, karaoke, games, e-books and comics in one app."]
       },
       support: {
         de: ["Hilfe, Anleitungen und häufige Fragen zu Collection Buddy für macOS."],
