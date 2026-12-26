@@ -96,7 +96,7 @@ body.cb-refresh[data-page="product"] {
 .cb-refresh .cb-details .product-story,.cb-refresh .cb-details .section {padding:30px 0 0;margin-top:24px;}
 .cb-refresh .cb-details .product-story-copy {position:static;}
 .cb-refresh .cb-details .section-heading h2,.cb-refresh .cb-details .product-story-copy h2 {font-size:clamp(1.4rem,2.3vw,2.1rem);}
-.cb-refresh .cb-price-large { color:#d9c4ff;font-size:clamp(2.3rem,4vw,3.3rem);font-weight:770;letter-spacing:-.06em;line-height:1.2;margin:0 0 14px; }
+.cb-refresh .cb-price-large { color:#d9c4ff;font-size:1.15rem;font-weight:600;letter-spacing:normal;line-height:1.4;margin:0 0 10px; }
 .cb-refresh .cb-tech-disclosure {padding:30px 0;}
 .cb-image-dialog { width:min(94vw,1500px);max-width:94vw;max-height:92vh;padding:14px;color:#f4f4ff;background:#0e1320;border:1px solid rgba(194,175,255,.34);border-radius:18px;overflow:auto; }
 .cb-image-dialog::backdrop {background:rgba(0,0,0,.84);backdrop-filter:blur(4px);}
